@@ -1,0 +1,1 @@
+I'm going to use the wiki feature to create announcements regarding the updates for the webring repository. 
